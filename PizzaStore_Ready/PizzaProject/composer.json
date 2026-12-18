@@ -1,0 +1,22 @@
+{
+    "name": "yourname/pizza-project",
+    "description": "Example project using PizzaLibrary",
+    "type": "project",
+    "license": "MIT",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../PizzaLibrary",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "yourname/pizza-library": "*"
+    },
+    "scripts": {
+        "start": "php index.php"
+    }
+}

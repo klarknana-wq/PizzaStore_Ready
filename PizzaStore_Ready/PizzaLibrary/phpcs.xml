@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<ruleset name="PizzaLibrary">
+    <description>PSR-12 coding standard for PizzaLibrary.</description>
+    <file>src</file>
+    <arg name="colors"/>
+    <arg value="sp"/>
+    <rule ref="PSR12"/>
+</ruleset>
